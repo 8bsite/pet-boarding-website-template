@@ -1,0 +1,24 @@
+/* section:sitters: from the HTML version's <style data-8b-part="section:sitters"> block */
+@layer template.sections {
+  #sitters { padding: clamp(56px, 9svh, 110px) var(--space-1) var(--space-1); }
+  #sitters .st-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-1); margin-bottom: clamp(28px, 5svh, 56px); padding: 0 10px; }
+  #sitters .st-head h2 { grid-column: 1 / 7; }
+  #sitters .st-head p { grid-column: 8 / 12; align-self: end; }
+  #sitters .st-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-1); align-items: start; }
+  #sitters .st-person:nth-child(2) { margin-top: 14svh; }
+  #sitters .st-person:nth-child(3) { margin-top: 5svh; }
+  #sitters .st-person:nth-child(4) { margin-top: 19svh; }
+  #sitters .st-photo { aspect-ratio: 3 / 4; }
+  #sitters .st-ledge { padding: 16px var(--space-2) var(--space-2); display: grid; gap: 6px; }
+  @media (max-width: 900px) {
+    #sitters .st-head h2, #sitters .st-head p { grid-column: 1 / 13; }
+    #sitters .st-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #sitters .st-person:nth-child(n) { margin-top: 0; }
+    #sitters .st-person:nth-child(even) { margin-top: 9svh; }
+    #sitters .st-person:nth-child(3) { margin-top: -9svh; }
+  }
+  @media (max-width: 767.98px) {
+    #sitters .st-ledge { padding: 12px 12px 14px; }
+    #sitters .st-ledge .m-text { font-size: 15px; line-height: 1.4; }
+  }
+}

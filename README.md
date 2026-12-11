@@ -70,7 +70,7 @@ No. The form asks for name, email, the cat's name, dates, a room and notes. It o
 Owners look for the vaccines you require and by when, nightly prices, who looks after the animals, how a day goes, and a form to ask for dates. This template has all of those for cats. For dogs, swap the cat photos and wording and rewrite the four house rules and the vaccine answer. Add reviews and a map yourself.
 
 **Can I use it as a pet sitting website template?**  
-Yes. As a pet sitting template it needs three changes: rename the room types as the packages you sell, turn the evening letters into the updates you send owners, and swap the four sitter portraits for your own people. Then edit the six timed slots of the day and add your town, phone and prices.
+Yes. As a pet sitting template it needs three changes: rename the room types as the packages you sell, turn the evening letters into the updates you send owners, and swap the four sitter portraits for your own people. Then edit the six timed slots of the day and add your town, phone and prices. The repository also has a [Next.js Tailwind website template](https://8b.com/templates/tailwind/) version of the same page in the nextjs folder, with Tailwind CSS v4 set up.
 
 ## Is it the right base?
 
@@ -80,6 +80,15 @@ Choose this template when guests sleep over and the pitch is the place: a catter
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, form, email) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/pet-boarding-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

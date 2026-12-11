@@ -1,0 +1,88 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] #opening .op-ink { display: block; }
+  }
+}
+@layer template.scenes {
+[data-8b-live] #opening { timeline-scope: --opening-t1; }
+[data-8b-live] #opening .op-s2 { view-timeline: --opening-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #opening .op-ink { animation-timeline: --opening-t1; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #opening .op-a, [data-8b-live] #opening .op-e, [data-8b-live] #opening .op-c, [data-8b-live] #opening .op-d, [data-8b-live] #opening .op-b { animation-timeline: --opening-t1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); animation-fill-mode: both; transform: none; }
+[data-8b-live] #opening .op-ink__curl > path { animation-name: opening-svg-m-curl-path-strokedashoffset; animation-timeline: --opening-t1; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #opening .op-house > li { animation-timeline: --opening-t1; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; }
+[data-8b-live] #opening .op-house > .m-surface-4 > .m-photo > img, [data-8b-live] #opening .op-house > li:is(:nth-of-type(6), :nth-of-type(7), :nth-of-type(10), :nth-of-type(12)) > .m-photo > img { animation-timeline: --opening-t1; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes opening-div-op-ink-translate-d { 0% { translate: 0px 0px; } 100% { translate: 0px -46.364%; } }
+@keyframes opening-div-op-ink-translate-m { 0% { translate: 0px 0px; } 100% { translate: 0px -42.5%; } }
+@keyframes opening-div-op-cell-translate-d { 0% { translate: 0px 0px; } 100% { translate: -4.627% -16vh; } }
+@keyframes opening-div-op-cell-translate-m { 0% { translate: 0px 0px; } 100% { translate: -4.178% -12vh; } }
+@keyframes opening-div-op-cell-translate-2-d { 0% { translate: 0px 0px; } 100% { translate: 5vw -30vh; } }
+@keyframes opening-div-op-cell-translate-2-m { 0% { translate: 0px 0px; } 100% { translate: 12.821% -22vh; } }
+@keyframes opening-div-op-cell-translate-3-d { 0% { translate: 0px 0px; } 100% { translate: -6vw 5.074%; } }
+@keyframes opening-div-op-cell-translate-3-m { 0% { translate: 0px 0px; } 100% { translate: -5.223% 2vh; } }
+@keyframes opening-div-op-cell-translate-4-d { 0% { translate: 0px 0px; } 100% { translate: 4.233% -10vh; } }
+@keyframes opening-div-op-cell-translate-4-m { 0% { translate: 0px 0px; } 100% { translate: 2.089% -8vh; } }
+@keyframes opening-div-op-cell-translate-5-d { 0% { translate: 0px 0px; } 100% { translate: 18.828% -20vh; } }
+@keyframes opening-div-op-cell-translate-5-m { 0% { translate: 0px 0px; } 100% { translate: -12.821% -18vh; } }
+@keyframes opening-svg-m-curl-path-strokedashoffset { 0% { stroke-dashoffset: 1px; } 99.998% { stroke-dashoffset: 0.0002px; } 100% { stroke-dashoffset: 0px; } }
+@keyframes opening-li-op-win-clippath { 0% { clip-path: inset(100% 0% 0%); } 99.998% { clip-path: inset(0.0001% 0% 0%); } 100% { clip-path: inset(0%); } }
+@keyframes opening-div-m-photo-img-translate-d { 0% { translate: 0px 45%; } 0.002% { translate: 0px 44.932%; } 100% { translate: 0px 0px; } }
+@keyframes opening-div-m-photo-img-translate-m { 0% { translate: 0px 45%; } 100% { translate: 0px 0px; } }
+@keyframes opening-li-op-win-clippath-2 { 0% { clip-path: inset(var(--opening-li-op-win-clippath-2-from, 100%) 0% 0%); } 99.998% { clip-path: inset(0.0001% 0% 0%); } 100% { clip-path: inset(0%); } }
+@keyframes opening-div-m-photo-img-translate-2 { 0% { translate: 0px 45%; } 0.002% { translate: 0px 44.932%; } 100% { translate: 0px 0px; } }
+@media (min-width: 768px) {
+  [data-8b-live] #opening .op-ink { animation-name: opening-div-op-ink-translate-d; animation-range: cover 0% cover 99.1326vh; }
+  [data-8b-live] #opening .op-a, [data-8b-live] #opening .op-e, [data-8b-live] #opening .op-c, [data-8b-live] #opening .op-d, [data-8b-live] #opening .op-b { animation-range: cover 0% cover 84.2627vh; }
+  [data-8b-live] #opening .op-a { animation-name: opening-div-op-cell-translate-d; }
+  [data-8b-live] #opening .op-e { animation-name: opening-div-op-cell-translate-2-d; }
+  [data-8b-live] #opening .op-c { animation-name: opening-div-op-cell-translate-3-d; }
+  [data-8b-live] #opening .op-d { animation-name: opening-div-op-cell-translate-4-d; }
+  [data-8b-live] #opening .op-b { animation-name: opening-div-op-cell-translate-5-d; }
+  [data-8b-live] #opening .op-ink__curl > path { animation-range: cover 5.948vh cover 47.5836vh; }
+  [data-8b-live] #opening .op-house > .m-surface-4 { animation-range: cover 14.6221vh cover 28.5006vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(4) { animation-range: cover 16.6047vh cover 30.4833vh; }
+  [data-8b-live] #opening .op-house > li { animation-name: opening-li-op-win-clippath; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(1) { animation-range: cover 17.596vh cover 31.4746vh; }
+  [data-8b-live] #opening .op-house > .m-surface-4 > .m-photo > img, [data-8b-live] #opening .op-house > li:is(:nth-of-type(6), :nth-of-type(7), :nth-of-type(10), :nth-of-type(12)) > .m-photo > img { animation-name: opening-div-m-photo-img-translate-d; }
+  [data-8b-live] #opening .op-house > .m-surface-4 > .m-photo > img { animation-range: cover 18.5874vh cover 38.4139vh; }
+  [data-8b-live] #opening .op-house > .m-surface-3 { animation-range: cover 19.5787vh cover 33.4572vh; }
+  [data-8b-live] #opening .op-house > .m-surface-2 { animation-range: cover 44.4857vh cover 58.3643vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(6) { animation-range: cover 45.4771vh cover 59.3556vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(7) { animation-range: cover 47.4597vh cover 61.3383vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(6) > .m-photo > img { animation-range: cover 49.4424vh cover 69.2689vh; }
+  [data-8b-live] #opening .m-surface-6 { animation-range: cover 50.4337vh cover 64.3123vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(7) > .m-photo > img { animation-range: cover 51.425vh cover 71.2515vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(12) { animation-range: cover 75.2169vh cover 89.0954vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(10) { animation-range: cover 76.2082vh cover 90.0867vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(9) { animation-range: cover 79.1822vh cover 93.0607vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(12) > .m-photo > img { animation-range: cover 79.1822vh cover 99.0087vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(10) > .m-photo > img { animation-range: cover 80.1735vh cover 100vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(11) { animation-range: cover 80.1735vh cover 94.052vh; }
+}
+@media (max-width: 767px) {
+  [data-8b-live] #opening .op-ink { animation-name: opening-div-op-ink-translate-m; animation-range: cover 0% cover 92.5926vh; }
+  [data-8b-live] #opening .op-a, [data-8b-live] #opening .op-e, [data-8b-live] #opening .op-c, [data-8b-live] #opening .op-d, [data-8b-live] #opening .op-b { animation-range: cover 0% cover 78.7037vh; }
+  [data-8b-live] #opening .op-a { animation-name: opening-div-op-cell-translate-m; }
+  [data-8b-live] #opening .op-e { animation-name: opening-div-op-cell-translate-2-m; }
+  [data-8b-live] #opening .op-c { animation-name: opening-div-op-cell-translate-3-m; }
+  [data-8b-live] #opening .op-d { animation-name: opening-div-op-cell-translate-4-m; }
+  [data-8b-live] #opening .op-b { animation-name: opening-div-op-cell-translate-5-m; }
+  [data-8b-live] #opening .op-ink__curl > path { animation-range: cover 5.5556vh cover 44.4444vh; }
+  [data-8b-live] #opening .op-house > .m-surface-4 { animation-range: cover 42.6018vh cover 55.5647vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(4) { animation-range: cover 58.1372vh cover 71.1002vh; }
+  [data-8b-live] #opening .op-house > li { animation-name: opening-li-op-win-clippath-2; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(1) { animation-range: cover 45.3794vh cover 58.3425vh; }
+  [data-8b-live] #opening .op-house > .m-surface-4 > .m-photo > img { animation-name: opening-div-m-photo-img-translate-m; animation-range: cover 46.3055vh cover 64.8239vh; }
+  [data-8b-live] #opening .op-house > .m-surface-3 { animation-range: cover 47.2314vh cover 60.1944vh; }
+  [data-8b-live] #opening .op-house > .m-surface-2 { animation-range: cover 69.969vh cover 82.9319vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(6) { animation-range: cover 57.2113vh cover 70.1743vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(7) { animation-range: cover 72.7468vh cover 85.7097vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(6) > .m-photo > img { animation-name: opening-div-m-photo-img-translate-2; animation-range: cover 60.915vh cover 79.4335vh; }
+  [data-8b-live] #opening .m-surface-6 { animation-range: cover 61.8409vh cover 74.8039vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(7) > .m-photo > img { animation-name: opening-div-m-photo-img-translate-2; animation-range: cover 76.4505vh cover 94.969vh; }
+  [data-8b-live] #opening .op-house > li:is(:nth-of-type(10), :nth-of-type(12)) { animation-range: cover 77.7778vh cover 90.7407vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(9) { animation-range: cover 74.5986vh cover 87.5616vh; }
+  [data-8b-live] #opening .op-house > li:is(:nth-of-type(10), :nth-of-type(12)) > .m-photo > img { animation-name: opening-div-m-photo-img-translate-2; animation-range: cover 81.4815vh cover 100vh; }
+  [data-8b-live] #opening .op-house > li:nth-of-type(11) { animation-range: cover 77.7778vh cover 90.7407vh; }
+}
+}

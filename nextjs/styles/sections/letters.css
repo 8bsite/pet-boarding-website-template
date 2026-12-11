@@ -1,0 +1,25 @@
+/* section:letters: from the HTML version's <style data-8b-part="section:letters"> block */
+@layer template.sections {
+  #letters { padding: clamp(56px, 9svh, 110px) var(--space-1) var(--space-1); }
+  #letters .lt-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-1); }
+  #letters .lt-intro { grid-column: 1 / 5; grid-row: 1 / 3; position: relative; padding: 10px var(--space-2) var(--space-2) 10px; display: flex; flex-direction: column; gap: 22px; }
+  #letters .lt-intro .m-curl { width: clamp(70px, 7vw, 110px); height: auto; margin-top: auto; color: var(--color-3); }
+  #letters .lt-list { grid-column: 5 / 13; grid-row: 1 / 3; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-1); }
+  #letters .lt-letter { display: grid; grid-template-rows: auto 1fr; }
+  #letters .lt-letter:first-child { grid-column: 1 / 3; grid-template-columns: .9fr 1.1fr; grid-template-rows: none; }
+  #letters .lt-photo { aspect-ratio: 4 / 3; }
+  #letters .lt-letter:first-child .lt-photo { aspect-ratio: auto; min-height: 340px; }
+  #letters .lt-body { padding: var(--space-2); display: flex; flex-direction: column; gap: 12px; }
+  #letters .lt-sign { margin-top: auto; }
+  @media (max-width: 900px) {
+    #letters .lt-intro { grid-column: 1 / 13; grid-row: 1; }
+    #letters .lt-list { grid-column: 1 / 13; grid-row: 2; }
+  }
+  @media (max-width: 767.98px) {
+    #letters .lt-list { grid-template-columns: 1fr; }
+    #letters .lt-letter:first-child { grid-column: 1; grid-template-columns: 1fr; }
+    #letters .lt-letter:first-child .lt-photo { min-height: 0; aspect-ratio: 4 / 3; }
+    #letters .lt-intro .m-curl { position: absolute; right: 8px; top: 0; width: 56px; }
+    #letters .lt-intro h2 { padding-right: 60px; }
+  }
+}

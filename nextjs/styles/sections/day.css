@@ -1,0 +1,16 @@
+/* section:day: from the HTML version's <style data-8b-part="section:day"> block */
+@layer template.sections {
+  #day { position: relative; padding: clamp(56px, 9svh, 110px) var(--space-1) var(--space-1); }
+  #day .dy-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); }
+  #day .dy-rail { min-width: 0; }
+  #day .dy-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 40px; padding: 0 10px 10px; }
+  #day .dy-head .m-text { max-width: 36ch; }
+  #day .dy-sky { display: none; }
+  #day .dy-track { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-1); }
+  #day .dy-hour { display: flex; flex-direction: column; gap: 10px; padding: var(--space-2) var(--space-2) 0; }
+  #day .dy-time { font-family: var(--font-1); font-size: clamp(40px, 4.2vw, 64px); font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+  #day .dy-hour .m-text { max-width: 34ch; }
+  #day .dy-photo { aspect-ratio: 4 / 3; margin: auto calc(-1 * var(--space-2)) 0; }
+  @media (max-width: 1000px) { #day .dy-track { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { #day .dy-track { grid-template-columns: 1fr; } }
+}

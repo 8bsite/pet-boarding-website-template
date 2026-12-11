@@ -1,0 +1,19 @@
+/* section:quiet: from the HTML version's <style data-8b-part="section:quiet"> block */
+@layer template.sections {
+  #quiet { padding: clamp(56px, 9svh, 110px) var(--space-1) var(--space-1); overflow-x: clip; }
+  #quiet .qt-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-1); margin-bottom: clamp(28px, 6svh, 64px); padding: 0 10px; }
+  #quiet .qt-head h2 { grid-column: 1 / 7; }
+  #quiet .qt-head p { grid-column: 8 / 12; align-self: end; }
+  #quiet .qt-rules { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-1); }
+  #quiet .qt-rule { min-height: clamp(280px, 40svh, 380px); padding: var(--space-2); display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
+  #quiet .qt-word { font-size: clamp(40px, 4.6vw, 74px); }
+  @media (max-width: 900px) {
+    #quiet .qt-head h2, #quiet .qt-head p { grid-column: 1 / 13; }
+    #quiet .qt-rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 767.98px) {
+    #quiet .qt-rule { min-height: 240px; padding: 16px; }
+    #quiet .qt-word { font-size: clamp(32px, 10vw, 44px); }
+    #quiet .qt-rule .m-text { font-size: 15px; line-height: 1.4; }
+  }
+}

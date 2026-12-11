@@ -1,0 +1,14 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="rise"] .line__in { animation-name: motion-rise-line-in-translate; animation-duration: 0.9s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rise"].is-in .line__in { animation-play-state: running; }
+[data-8b-live] #footer .ft-mark { overflow-x: clip; overflow-y: clip; }
+[data-8b-live] [data-8b-motion~="curl"] { view-timeline: --motion-curl block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="curl"] path { animation-name: motion-curl-path-strokedashoffset; animation-timeline: --motion-curl; animation-range: cover 5vh cover calc(100% - 45vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] [data-8b-motion~="peek"] { view-timeline: --motion-peek block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="peek"] > :first-child { animation-name: motion-peek; animation-timeline: --motion-peek; animation-range: cover 0% cover 60vh; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes motion-peek { 0% { translate: 0px 42%; } 100% { translate: 0px 0px; } }
+@keyframes motion-rise-line-in-translate { 0% { translate: 0px calc(108% + 0.1296em); } 100% { translate: 0px 0px; } }
+@keyframes motion-curl-path-strokedashoffset { 0% { stroke-dashoffset: 1px; } 99.998% { stroke-dashoffset: 0.0002px; } 100% { stroke-dashoffset: 0px; } }
+}

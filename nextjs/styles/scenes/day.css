@@ -1,0 +1,21 @@
+/* scene:day: from the HTML version's <style data-8b-part="scene:day"> block */
+@layer template.scenes {
+[data-8b-live] #day { padding: 0; height: calc(100svh + max(100vh, 1.15 * var(--day-travel, 0px))); view-timeline: --day block; view-timeline-inset: 0; }
+[data-8b-live] #day .dy-stage { position: sticky; top: 0; height: 100svh; padding: calc(64px + var(--space-1)) var(--space-1) var(--space-1); grid-template-rows: auto minmax(0, .5fr) minmax(0, 1fr); overflow: clip; }
+[data-8b-live] #day .dy-sky { display: block; position: relative; overflow: clip; container-type: size; background: var(--color-3); animation-name: day-sky; }
+[data-8b-live] #day .dy-disc { position: absolute; left: 0; top: 0; width: clamp(84px, 15vmin, 160px); aspect-ratio: 1; border-radius: 50%; background: var(--color-1); animation-name: day-disc-x, day-disc-y; }
+[data-8b-live] #day .dy-rail { min-height: 0; }
+[data-8b-live] #day .dy-track { display: flex; width: max-content; height: 100%; animation-name: day-track; }
+[data-8b-live] #day .dy-sky, [data-8b-live] #day .dy-disc, [data-8b-live] #day .dy-track { animation-timeline: --day; animation-range: contain 0% contain 100%; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #day .dy-hour { width: clamp(290px, 31vw, 450px); padding-top: clamp(16px, 2vw, 28px); gap: 6px; }
+[data-8b-live] #day .dy-photo { aspect-ratio: auto; flex: 1 1 0; min-height: 90px; }
+@keyframes day-track { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--day-travel, 0px)) 0px; } }
+@keyframes day-sky { 0% { background-color: var(--color-3); } 20% { background-color: var(--color-10); } 40% { background-color: var(--color-9); } 60% { background-color: var(--color-6); } 80% { background-color: var(--color-7); } 100% { background-color: var(--color-5); } }
+@keyframes day-disc-x { 0% { translate: 6cqw 0px; } 100% { translate: calc(94cqw - 100%) 0px; } }
+@keyframes day-disc-y { 0%, 2% { transform: translateY(calc(100cqh + 4px)); animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1); } 44%, 58% { transform: translateY(12cqh); animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0); } 98%, 100% { transform: translateY(calc(100cqh + 4px)); } }
+@media (max-width: 767.98px) {
+  [data-8b-live] #day .dy-stage { padding-top: calc(56px + var(--space-1)); grid-template-rows: auto minmax(0, .38fr) minmax(0, 1fr); }
+  [data-8b-live] #day .dy-hour { width: 80vw; }
+  [data-8b-live] #day .dy-head .m-text { display: none; }
+}
+}

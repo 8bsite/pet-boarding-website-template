@@ -1,0 +1,80 @@
+/* section:opening: from the HTML version's <style data-8b-part="section:opening"> block */
+@layer template.sections {
+  #opening { position: relative; overflow: clip; }
+  #opening .op-s1 { position: relative; z-index: 1; height: 100svh; min-height: 640px; padding: calc(64px + var(--space-1)) var(--space-1) var(--space-1); }
+  #opening .op-grid { height: 100%; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--space-1); }
+  #opening .op-cell { display: grid; min-width: 0; min-height: 0; }
+  #opening .op-panel { position: relative; min-height: 0; padding: var(--space-2); display: flex; flex-direction: column; gap: 14px; }
+  #opening .op-a { grid-column: 1 / 9; grid-row: 1; }
+  #opening .op-a .op-panel { justify-content: flex-end; }
+  #opening .op-title { font-size: clamp(46px, 8.6vw, 136px); max-width: 7em; }
+  #opening .op-b { grid-column: 9 / 13; grid-row: 1 / 3; }
+  #opening .op-b .op-panel { padding: 0; gap: 0; }
+  #opening .op-photo { flex: 1; min-height: 0; }
+  #opening .op-photo img { width: 124%; left: -12%; object-position: 50% 30%; }
+  #opening .op-ledge { padding: 16px var(--space-2) 18px; }
+  #opening .op-c { grid-column: 1 / 4; grid-row: 2; }
+  #opening .op-c .op-panel { justify-content: flex-end; }
+  #opening .op-d { grid-column: 4 / 7; grid-row: 2; }
+  #opening .op-d .op-panel { justify-content: space-between; }
+  #opening .op-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+  #opening .op-curl { position: absolute; right: 9%; top: 11%; width: clamp(60px, 6.6vw, 104px); height: auto; transform-origin: 50% 100%; }
+  #opening .op-d .m-text-4 { max-width: 10em; }
+  #opening .op-e { grid-column: 7 / 9; grid-row: 2; }
+  #opening .op-e .op-panel { justify-content: space-between; }
+  #opening .op-e .m-text { font-size: 16px; }
+
+  #opening .op-s2 { position: relative; z-index: 3; min-height: 100svh; padding: calc(64px + var(--space-1)) var(--space-1) var(--space-1); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-1); }
+  #opening .op-s2__text { position: relative; z-index: 1; grid-column: 1 / 5; align-self: start; display: grid; gap: 22px; justify-items: start; padding: 0 var(--space-2) var(--space-2) 10px; }
+  #opening .op-house { position: relative; z-index: 1; grid-column: 5 / 13; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: var(--space-1); }
+  #opening .op-win { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 150px; clip-path: inset(0 0 0 0); }
+  #opening .op-win__photo { position: absolute; inset: 0 0 42px; }
+  #opening .op-win__label { position: absolute; left: 0; right: 0; bottom: 0; height: 42px; padding: 10px 12px 0; border-top: var(--space-1) solid var(--color-1); }
+  #opening .op-win--plain::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 42px; width: var(--space-1); margin-left: calc(var(--space-1) / -2); background: var(--color-1); }
+  #opening .op-win--plain::after { content: ""; position: absolute; left: 0; right: 0; top: 40%; height: var(--space-1); background: var(--color-1); }
+  #opening .op-ink { display: none; position: absolute; z-index: 0; top: 0; left: -3%; width: 106%; height: 220svh; pointer-events: none; color: var(--color-1); }
+  #opening .op-ink__hill { width: 100%; height: 100%; fill: currentColor; }
+  #opening .op-ink__curl { position: absolute; left: 16%; top: -17svh; width: clamp(110px, 12vw, 190px); height: auto; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #opening .op-a .op-panel { animation: op-from-left .9s cubic-bezier(.2, .7, .2, 1) backwards; }
+    #opening .op-b .op-panel { animation: op-from-right 1s .05s cubic-bezier(.2, .7, .2, 1) backwards; }
+    #opening .op-c .op-panel { animation: op-from-below .9s .1s cubic-bezier(.2, .7, .2, 1) backwards; }
+    #opening .op-d .op-panel { animation: op-from-below .9s .16s cubic-bezier(.2, .7, .2, 1) backwards; }
+    #opening .op-e .op-panel { animation: op-from-above .9s .2s cubic-bezier(.2, .7, .2, 1) backwards; }
+    #opening .op-photo img { animation: op-look 6s ease-in-out infinite alternate; }
+    #opening .op-curl { animation: op-sway 2.6s ease-in-out infinite alternate; }
+    #opening .op-s1[data-paused] .op-photo img, #opening .op-s1[data-paused] .op-curl { animation-play-state: paused; }
+  }
+  @keyframes op-from-left { from { transform: translateX(-32px); } }
+  @keyframes op-from-right { from { transform: translateX(32px); } }
+  @keyframes op-from-below { from { transform: translateY(32px); } }
+  @keyframes op-from-above { from { transform: translateY(-32px); } }
+  @keyframes op-look { from { transform: translateX(-8%); } to { transform: translateX(8%); } }
+  @keyframes op-sway { from { transform: rotate(-10deg); } to { transform: rotate(10deg); } }
+
+  @media (max-width: 767.98px) {
+    #opening .op-s1 { height: auto; min-height: 100svh; padding-top: calc(56px + var(--space-1)); }
+    #opening .op-grid { height: auto; min-height: calc(100svh - 56px - 2 * var(--space-1)); grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: auto minmax(190px, 1fr) auto auto; }
+    #opening .op-title { font-size: clamp(40px, 12.4vw, 60px); }
+    #opening .op-a { grid-column: 1 / 7; grid-row: 1; }
+    #opening .op-b { grid-column: 1 / 4; grid-row: 2; }
+    #opening .op-ledge { padding: 10px 14px 12px; }
+    #opening .op-e { grid-column: 4 / 7; grid-row: 2; }
+    #opening .op-e .op-panel { gap: 8px; }
+    #opening .op-e .m-text { font-size: 15px; line-height: 1.4; }
+    #opening .op-c { grid-column: 1 / 7; grid-row: 3; }
+    #opening .op-d { grid-column: 1 / 7; grid-row: 4; }
+    #opening .op-d .op-panel { gap: 14px; }
+    #opening .op-curl { width: 44px; top: 14px; right: 18px; }
+    #opening .op-s2 { padding-top: calc(56px + var(--space-1)); grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    #opening .op-s2__text { grid-column: 1; align-self: start; padding: 10px 6px 18px; gap: 16px; }
+    #opening .op-house { grid-column: 1; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(104px, 1fr)); }
+    #opening .op-win { min-height: 104px; }
+    #opening .op-win__photo { bottom: 34px; }
+    #opening .op-win--plain::before { bottom: 34px; }
+    #opening .op-win__label { height: 34px; padding: 7px 8px 0; font-size: 11px; letter-spacing: .04em; }
+    #opening .op-ink { height: 240svh; }
+    #opening .op-ink__curl { left: 12%; top: -9svh; width: 84px; }
+  }
+}

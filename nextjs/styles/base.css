@@ -1,0 +1,20 @@
+/* base: from the HTML version's <style data-8b-part="base"> block */
+@layer template.base {
+/* font fallbacks: start */
+@font-face { font-family: "Gabarito Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 80.9%; ascent-override: 116.2%; descent-override: 32.1%; line-gap-override: 0%; }
+@font-face { font-family: "Gabarito Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 98.7%; ascent-override: 95.3%; descent-override: 26.4%; line-gap-override: 0%; }
+@font-face { font-family: "Rethink Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 94.4%; ascent-override: 104.9%; descent-override: 32.9%; line-gap-override: 0%; }
+@font-face { font-family: "Rethink Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 103.9%; ascent-override: 95.3%; descent-override: 29.8%; line-gap-override: 0%; }
+@font-face { font-family: "Playwrite US Modern Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 116.5%; ascent-override: 115.9%; descent-override: 37.8%; line-gap-override: 0%; }
+/* font fallbacks: end */
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: var(--8b-keep, 100%); text-size-adjust: 100%; }
+  body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 17px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  img, svg { display: block; max-width: 100%; }
+  h1, h2, h3, p, ol, ul, figure, blockquote, address, dl, dd { margin: 0; }
+  ol, ul { padding: 0; list-style: none; }
+  address { font-style: normal; }
+  a { color: inherit; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+}

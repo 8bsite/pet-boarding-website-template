@@ -1,0 +1,17 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+  #faq { padding: clamp(56px, 9svh, 110px) var(--space-1) var(--space-1); }
+  #faq .fq-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-1); align-items: stretch; }
+  #faq .fq-head { grid-column: 1 / 6; padding: var(--space-2); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 380px; }
+  #faq .fq-list { grid-column: 6 / 13; display: grid; gap: var(--space-1); align-content: start; }
+  #faq .fq-item summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 20px var(--space-2); cursor: pointer; list-style: none; }
+  #faq .fq-item summary::-webkit-details-marker { display: none; }
+  #faq .fq-item summary::after { content: ""; flex: none; width: 18px; height: 18px; background: linear-gradient(currentColor, currentColor) center / 100% 3px no-repeat, linear-gradient(currentColor, currentColor) center / 3px 100% no-repeat; transition: transform .35s; }
+  #faq .fq-item[open] summary::after { transform: rotate(45deg); }
+  #faq .fq-item summary:focus-visible { outline-offset: -6px; }
+  #faq .fq-a { padding: 0 var(--space-2) var(--space-2); max-width: 62ch; }
+  @media (max-width: 900px) {
+    #faq .fq-head, #faq .fq-list { grid-column: 1 / 13; }
+    #faq .fq-head { min-height: 0; }
+  }
+}

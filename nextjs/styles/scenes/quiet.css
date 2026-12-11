@@ -1,0 +1,18 @@
+/* scene:quiet: from the HTML version's <style data-8b-part="scene:quiet"> block */
+@layer template.scenes {
+[data-8b-live] #quiet .qt-rules { view-timeline: --quiet-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #quiet .qt-rules > li { animation-timeline: --quiet-t1; animation-range: cover 5vh cover calc(50% - 6vh), cover 5vh cover calc(50% - 6vh), cover calc(17.5% + 1.15vh) cover calc(47.5% - 5.45vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), cubic-bezier(0.3333, 1, 0.6667, 1), linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #quiet .qt-rules > li > .m-text-8 { -webkit-text-stroke-color: currentColor; animation-name: quiet-p-m-text-8-stroke; animation-timeline: --quiet-t1; animation-range: cover calc(12.5% + 2.25vh) cover calc(47.5% - 5.45vh); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes quiet-li-qt-rule-rotate-d { 0% { rotate: var(--quiet-li-qt-rule-rotate-from, -7deg); } 100% { rotate: 0deg; } }
+@keyframes quiet-li-qt-rule-rotate-m { 0% { rotate: var(--quiet-li-qt-rule-rotate-from-m, -3.15deg); } 100% { rotate: 0deg; } }
+@keyframes quiet-li-qt-rule-translate-d { 0% { translate: var(--quiet-li-qt-rule-translate-from, 34px) var(--quiet-li-qt-rule-translate-from-2, -50px); } 100% { translate: 0px 0px; } }
+@keyframes quiet-li-qt-rule-translate-m { 0% { translate: var(--quiet-li-qt-rule-translate-from-m, 15.3px) var(--quiet-li-qt-rule-translate-from-2-m, -22.5px); } 100% { translate: 0px 0px; } }
+@keyframes quiet-li-qt-rule-backgroundcolor { 0% { background-color: var(--color-3); } 100% { background-color: rgb(var(--quiet-li-qt-rule-backgroundcolor-to, 128), var(--quiet-li-qt-rule-backgroundcolor-to-2, 168), var(--quiet-li-qt-rule-backgroundcolor-to-3, 155)); } }
+@keyframes quiet-p-m-text-8-stroke { 0% { -webkit-text-stroke-width: 0.045em; } 100% { -webkit-text-stroke-width: 0px; } }
+@media (min-width: 768px) {
+  [data-8b-live] #quiet .qt-rules > li { animation-name: quiet-li-qt-rule-rotate-d, quiet-li-qt-rule-translate-d, quiet-li-qt-rule-backgroundcolor; }
+}
+@media (max-width: 767px) {
+  [data-8b-live] #quiet .qt-rules > li { animation-name: quiet-li-qt-rule-rotate-m, quiet-li-qt-rule-translate-m, quiet-li-qt-rule-backgroundcolor; }
+}
+}

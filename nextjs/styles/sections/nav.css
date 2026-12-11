@@ -1,0 +1,21 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+  #nav .nav__bar { position: fixed; z-index: 50; top: 0; left: 0; right: 0; height: 64px; display: flex; align-items: center; gap: 28px; padding: 0 var(--space-1) 0 calc(var(--space-1) + 10px); background: var(--color-1); color: var(--color-2); transition: transform .4s cubic-bezier(.3, .7, .2, 1); }
+  #nav[data-hidden] .nav__bar { transform: translateY(-100%); }
+  #nav .nav__brand { font-family: var(--font-1); font-size: 30px; font-weight: 900; letter-spacing: -.04em; line-height: 1; text-decoration: none; }
+  #nav .nav__links { display: flex; gap: 26px; margin-left: auto; font-size: 15px; }
+  #nav .nav__toggle { display: none; }
+  #nav .nav__menu:not([hidden]) { position: fixed; z-index: 60; inset: 0; display: grid; grid-template-rows: auto 1fr; gap: var(--space-1); padding: var(--space-1); background: var(--color-1); overflow-y: auto; }
+  #nav .nav__close { justify-self: end; margin: 2px 2px 0 0; }
+  #nav .nav__close .m-iconbtn__icon { transform: rotate(45deg); height: 18px; }
+  #nav .nav__close .m-iconbtn__icon::before, #nav .nav__close .m-iconbtn__icon::after { top: 50%; bottom: auto; margin-top: -1.5px; }
+  #nav .nav__close .m-iconbtn__icon::after { transform: rotate(90deg); }
+  #nav .nav__menu ul { display: grid; gap: var(--space-1); grid-auto-rows: minmax(64px, 1fr); }
+  #nav .nav__menu a { display: flex; align-items: flex-end; height: 100%; padding: 16px 18px; font-family: var(--font-1); font-size: 34px; font-weight: 800; letter-spacing: -.02em; line-height: 1; text-decoration: none; }
+  @media (max-width: 860px) {
+    #nav .nav__bar { height: 56px; gap: 10px; }
+    #nav .nav__links { display: none; }
+    #nav .nav__book { margin-left: auto; }
+    #nav .nav__toggle { display: inline-grid; }
+  }
+}

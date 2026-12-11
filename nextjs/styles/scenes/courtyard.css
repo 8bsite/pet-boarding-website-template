@@ -1,0 +1,26 @@
+/* scene:courtyard: from the HTML version's <style data-8b-part="scene:courtyard"> block */
+@layer template.scenes {
+[data-8b-live] #courtyard .cy-window { view-timeline: --courtyard-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(-n+6), [data-8b-live] #courtyard .cy-window > div:nth-of-type(-n+6) > .cy-tint { animation-timeline: --courtyard-t1; animation-fill-mode: both; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(-n+6) { animation-range: cover 8vh cover calc(50% - 2vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(1) { animation-name: courtyard-div-cy-pane-translate; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(2) { animation-name: courtyard-div-cy-pane-translate-2; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(3) { animation-name: courtyard-div-cy-pane-translate-3; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(4) { animation-name: courtyard-div-cy-pane-translate-4; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(5) { animation-name: courtyard-div-cy-pane-translate-5; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(6) { animation-name: courtyard-div-cy-pane-translate-6; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(-n+6) > .cy-tint { animation-name: courtyard-span-cy-tint-opacity; animation-timing-function: linear; }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(1) > .cy-tint { animation-range: cover calc(15% + 5vh) cover calc(42.5% - 0.5vh); }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(2) > .cy-tint { animation-range: cover calc(16.5% + 4.7vh) cover calc(44% - 0.8vh); }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(3) > .cy-tint { animation-range: cover calc(18% + 4.4vh) cover calc(45.5% - 1.1vh); }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(4) > .cy-tint { animation-range: cover calc(19.5% + 4.1vh) cover calc(47% - 1.4vh); }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(5) > .cy-tint { animation-range: cover calc(21% + 3.8vh) cover calc(48.5% - 1.7vh); }
+[data-8b-live] #courtyard .cy-window > div:nth-of-type(6) > .cy-tint { animation-range: cover calc(22.5% + 3.5vh) cover calc(50% - 2vh); }
+@keyframes courtyard-div-cy-pane-translate { 0% { translate: -5% -20%; } 100% { translate: 0px 0px; } }
+@keyframes courtyard-div-cy-pane-translate-2 { 0% { translate: 4% 16%; } 100% { translate: 0px 0px; } }
+@keyframes courtyard-div-cy-pane-translate-3 { 0% { translate: -3% -11%; } 100% { translate: 0px 0px; } }
+@keyframes courtyard-div-cy-pane-translate-4 { 0% { translate: 6% 22%; } 100% { translate: 0px 0px; } }
+@keyframes courtyard-div-cy-pane-translate-5 { 0% { translate: -6% 12%; } 100% { translate: 0px 0px; } }
+@keyframes courtyard-div-cy-pane-translate-6 { 0% { translate: 3% -18%; } 100% { translate: 0px 0px; } }
+@keyframes courtyard-span-cy-tint-opacity { 0% { opacity: 0.94; } 100% { opacity: 0; } }
+}
