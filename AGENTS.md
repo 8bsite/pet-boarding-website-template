@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `The Tower` is 9, `Call` is 4, `Write` is 5, `Sill` is 4.
 - The colour panels, gutters, the black hill, the disc and the curls are CSS and SVG, not images: recolour them through the colour variables in :root.
 - The opening facade has exactly twelve windows, the courtyard window exactly six panes and the quiet section exactly four rules: the motion CSS times each window and pane by its :nth-of-type position, and each rule carries its own start tilt and colour in inline variables, so adding or removing one needs matching CSS.
@@ -51,8 +51,8 @@ All demo text, never to be invented:
 ## Known limits
 - Without JavaScript the phone menu button cannot open the overlay. The footer repeats Rooms, A day at Sill, The courtyard, First visit and Book a stay, but Questions (#faq) has no other link on phones.
 - In rooms, while the motion plays, the text inside each room panel is clipped until the panel has grown; it is complete when the panel is in the middle of the screen.
-- Without scroll-driven animation support (Firefox today) or with reduced motion on, the scroll scenes do not run: the opening has no black hill, the day section shows its six panels as a plain grid without the sky band and the disc, and the wheel scrolls natively. The load-in of the first screen and its slow photo pan still play unless reduced motion is on.
+- Without scroll-driven animation support (older browsers) or with reduced motion on, the scroll scenes do not run: the opening has no black hill, the day section shows its six panels as a plain grid without the sky band and the disc, and the wheel scrolls natively. The load-in of the first screen and its slow photo pan still play unless reduced motion is on.
 - The handwriting face is a third font family used only for the three letters; drop it and use the body font if you need fewer font files.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Sill left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Sill left only in class names.
