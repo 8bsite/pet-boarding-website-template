@@ -20,7 +20,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The opening facade has exactly twelve windows, the courtyard window exactly six panes and the quiet section exactly four rules: the motion CSS times each window and pane by its :nth-of-type position, and each rule carries its own start tilt and colour in inline variables, so adding or removing one needs matching CSS.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #0b0a0a (black page and gutters), `--color-2` #f4f1ee (off-white text), `--color-3` #cf6224 (orange panels, sky, wordmark), `--color-4` #6e1116 (maroon panels), `--color-5` #5a3cd4 (violet panels), `--color-6` #bca59d (taupe panels and form), `--color-7` #a97d9c (mauve panels), `--color-8` #9b3418 (rust panel behind the rooms heading and the Brushing hour), `--color-9` #80a89b (sage panels), `--color-10` #e3b867 (mustard panels, button hover); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, form, email): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
